@@ -5,7 +5,7 @@ build-backend = "flit_core.buildapi"
 [project]
 name = "djibouti_health"
 version = "0.0.1"
-description = "Public health analysis of Djibouti and the Horn of Africa (2000-2024) using WHO and World Bank APIs."
+description = "Tuberculosis in Djibouti and the Horn of Africa (2000-2024): analysis of WHO Global TB Programme data."
 authors = [
   { name = "Samatar Barkadleh" },
 ]
